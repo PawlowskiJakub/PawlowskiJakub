@@ -5,18 +5,18 @@
 Hi, I'm **Jakub Pawłowski** 👋  
 
 🎓 Bachelor of Engineering in Electronics and Telecommunications with a specialization in Telecommunications Networks <br>
-🔐 **Cybersecurity & Networks enthusiast**<br>
-💻 **My current stack:** Python, Linux, C#, Networks basics.<br>
+🔐 
+💻 **My current stack:** C, Python, Linux, Hardware Troubleshooting, Soldering<br>
 
 ## 🎯 Current Focus
 
-📝 Currently focusing on learning for the **CCNA certification**.<br>
-⚡ Learning entry Cyber-knowledge on [TryHackMe](https://tryhackme.com/p/Panato)<br>
-💻 Practicing Linux skills on Overthewire and Linux Upskill Challenge.<br>
+📝 Currently focusing on improving C language knowledge.
+⚡ ...
+💻 ...<br>
 
 ## 🔎 My Interests
 
-- Cybersecurity, audio, modern tech, board games<br>
+- Embedded, Hardware Security, Audio, modern tech, board games<br>
 - IT hardware diagnostics and maintenance<br>
 - Tech consulting and hardware cost-optimization<br>
 
